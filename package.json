@@ -1,0 +1,28 @@
+{
+  "name": "letterboxd-graph",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "inspect-rss": "tsx scripts/inspect-rss.ts",
+    "check-normalise": "tsx scripts/check-normalise.ts",
+    "fetch-feeds": "tsx scripts/fetch-feeds.ts",
+    "enrich": "tsx --env-file=.env.local scripts/enrich.ts",
+    "dev": "next dev",
+    "check-states": "tsx scripts/check-states.ts"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.5.0",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-force-graph-2d": "^1.29.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
